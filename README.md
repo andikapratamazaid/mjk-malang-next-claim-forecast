@@ -1,4 +1,4 @@
-# Malang Next Claim Earned Weight Forecast — PT Modern Jaya Konstruksi
+# Malang Next Claim Earned Weight Forecast PT Modern Jaya Konstruksi
 
 **Power BI scenario forecast of the next progress claim for a Malang boiler building:
 67.1% conservative, 80.6% realistic, 87.1% optimistic, from 60.0% at Claim II.**
